@@ -1,0 +1,8 @@
+{
+  "name": "fpp-portfinder",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Port Finder for Falcon Player: tests",
+  "scripts": { "test": "node --test" },
+  "devDependencies": { "jsdom": "^26.0.0" }
+}

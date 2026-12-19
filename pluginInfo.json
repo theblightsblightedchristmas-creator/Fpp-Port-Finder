@@ -2,7 +2,7 @@
     "repoName": "fpp-PortFinder",
     "name": "Port Finder",
     "author": "BlightMan24",
-    "description": "Search for a prop (or a channel number) and see what controller and port it is on.",
+    "description": "Find which controller and port any prop is on. Imports your xLights layout, shows a port map with free ports, checks for overloaded ports, prints wiring sheets and makes an offline page for your phone.",
     "homeURL": "",
     "srcURL": "",
     "bugURL": "",
